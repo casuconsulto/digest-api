@@ -1,5 +1,7 @@
 # digest-api — index
 
+what it is: api for the daily tech digest editions.
+
 agents: read this first. generated 2026-12-20 from deploy-budget registry + directory listing (casu doctor debt batch); edit freely, facts over prose.
 
 readme heading: digest-api — daily tech digest editions, as an api
