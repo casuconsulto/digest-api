@@ -90,3 +90,9 @@ ingested editions.
 
 - [docs/history.md](docs/history.md) — history and rationale moved out
   of this readme
+
+## glossary
+
+| term | meaning |
+|---|---|
+| oz | the maintainer |
